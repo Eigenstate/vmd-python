@@ -67,7 +67,7 @@ OBJS = ${ARCHDIR}/analyze.o \
 ${ARCHDIR}/rnaview.exe: ${OBJS}
 	LINK ${OBJS} /OUT:${ARCHDIR}/rnaview.exe
 ${ARCHDIR}/rnaview: ${OBJS}
-	${CC} ${CCFLAGS} ${OBJS} -o ${ARCHDIR}/rnaview -lm
+	${CC} ${CCFLAGS} ${OBJS} ${LDFLAGS} -o ${ARCHDIR}/rnaview -lm
 
 ${ARCHDIR}/analyze.o: ${SRCDIR}/analyze.c
 	${CC} ${CCFLAGS} ${INCDIR} -c ${SRCDIR}/analyze.c $(COPTO)${ARCHDIR}/analyze.o

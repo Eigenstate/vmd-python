@@ -66,7 +66,7 @@ OBJS = ${ARCHDIR}/alnscore.o \
 ${ARCHDIR}/clustalw.exe: ${OBJS}
 	LINK ${OBJS} /OUT:${ARCHDIR}/clustalw.exe
 ${ARCHDIR}/clustalw: ${OBJS}
-	${CC} ${CCFLAGS} ${OBJS} -o ${ARCHDIR}/clustalw -lm
+	${CC} ${CCFLAGS} ${OBJS} ${LDFLAGS} -o ${ARCHDIR}/clustalw -lm
     
     
 # Objects.
