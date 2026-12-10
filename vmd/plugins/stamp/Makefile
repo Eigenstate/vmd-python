@@ -101,7 +101,7 @@ OBJS = ${ARCHDIR}/a3to1.o \
 ${ARCHDIR}/stamp.exe: ${OBJS}
 	LINK ${OBJS} /OUT:${ARCHDIR}/stamp.exe
 ${ARCHDIR}/stamp: ${OBJS}
-	${CC} ${CCFLAGS} ${OBJS} -o ${ARCHDIR}/stamp -lm
+	${CC} ${CCFLAGS} ${OBJS} ${LDFLAGS} -o ${ARCHDIR}/stamp -lm
     
     
 # Objects.
